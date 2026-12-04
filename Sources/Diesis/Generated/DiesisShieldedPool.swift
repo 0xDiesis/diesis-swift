@@ -695,6 +695,8 @@ public enum DiesisShieldedPool {
     }
 
     /// Decoded result of `ENCRYPTED_NOTE_BYTES()`.
+    ///
+    /// Exact length of one encrypted note: version (1), X-Wing (ML-KEM-768 and X25519) ciphertext (1120), nonce (24) and sealed note (112).
     public struct ENCRYPTEDNOTEBYTESResult: Sendable, Hashable {
         public let uint256: BigUInt
 
